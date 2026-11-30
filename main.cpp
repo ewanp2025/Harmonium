@@ -1220,8 +1220,6 @@ static void esp32LoopTick() {
     bool touching = g_tft->getTouch(&tx, &ty);
 
     if (touching && !wasTouching) {
-        // testing touch screen can remove later
-        Serial.printf("TOUCH tx=%u ty=%u\n", tx, ty);
 if (g_modalState == MODAL_GPIO_CFG) {
             int padY   = u.compactLabels ? 24 : 44;
             int startY = padY + (u.compactLabels ? 18 : 46);
