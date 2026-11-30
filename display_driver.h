@@ -325,7 +325,7 @@ public:
             cfg.y_max      = 3900;
             cfg.pin_int    = -1;
             cfg.bus_shared = true;
-            cfg.offset_rotation = TFT_ROTATION ^ 4;
+            cfg.offset_rotation = TFT_ROTATION ^ 6;
             // might have to change the above to ^6
             cfg.freq       = 1000000;
             cfg.spi_host   = SPI2_HOST;
