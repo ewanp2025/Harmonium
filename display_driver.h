@@ -34,7 +34,7 @@
 #define TFT_SPI_CS   10
 #define TFT_SPI_DC   4
 #define TFT_SPI_RST  5
-#define TFT_SPI_BL   44
+#define TFT_SPI_BL   47
 #define TOUCH_SPI_CS 14
 #define TOUCH_SPI_IRQ 21
 #endif
