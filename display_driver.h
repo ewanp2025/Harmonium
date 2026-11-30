@@ -321,12 +321,11 @@ public:
             auto cfg = _touch_instance.config();
             cfg.x_min      = 300;
             cfg.x_max      = 3900;
-            cfg.y_min      = 300;
-            cfg.y_max      = 3900;
-            // test
+            // these will need to manually be edited if screen is rotated
+            cfg.y_min      = 3900;
+            cfg.y_max      = 3000;
+            // these will need to manually be edited if screen is rotated
             cfg.pin_int    = -1;
-            //cfg.pin_int    = TOUCH_SPI_IRQ;
-            // test
             cfg.bus_shared = true;
             cfg.offset_rotation = TFT_ROTATION;
             // test
