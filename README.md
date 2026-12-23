@@ -74,7 +74,6 @@ Because the Waveshare 7-inch development board used for testing and development 
   * GND: GND
      
   Connect an external I2S DAC breakout (such as a PCM5102A for a 3.5 mm jack, or a MAX98357A for a direct speaker) to these pins for clean, zero-latency physical audio output. 
-  > **\*\* Please note** that the above (I2S) has not been tested, as I have not wished to break connections on my test board which lacks an array of GPIO pins.
 
 * **Wi-Fi Hotspot Audio Streaming (OUT: WIFI):** The board creates its own standalone Wi-Fi Access Point named `Harmonium_Box` (Password: `12345678`). 
   Connect your phone, tablet, or PC to the network and navigate to `http://192.168.4.1` in your browser. 
