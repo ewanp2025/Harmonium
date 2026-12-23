@@ -36,7 +36,8 @@ This is also tested running on the Waveshare ESP32-S3 Touch LCD 7", as I used th
 
 ## Pin Mapping for ESP32-S3-DevKitC-1
 
-* **I2S Hardware Audio (Default):** Digital PCM audio streams continuously out of the ESP32-S3 I2S0 peripheral at 22,050 Hz (16-bit stereo). 
+* **I2S Hardware Audio (Default):** Digital PCM audio streams continuously out of the ESP32-S3 I2S0 peripheral at 22,050 Hz (16-bit stereo).
+
   *Pin mapping: Audio (PCM5102A)*
   * BCLK (Bit Clock): GPIO 6
   * LRCK / WS (Word Select): GPIO 16
@@ -46,6 +47,7 @@ This is also tested running on the Waveshare ESP32-S3 Touch LCD 7", as I used th
 
   * Solder bridge H3L (Left + Middle) on the PCM5102A when print is oriented the proper way up
   * Solder bridge H4L (Middle + Right) on the PCM5102A when print is oriented the proper way up
+  <img width="193" height="112" alt="IMG_20261224_080318261" src="https://github.com/user-attachments/assets/8fd56bcc-1fd1-457c-9fe3-6be82384ecf2" />
 
  
   *Pin mapping: Screen (240x320 2.4" SPI TFT)*
