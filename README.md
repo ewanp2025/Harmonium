@@ -30,6 +30,11 @@ The primary reference hardware tested is the Waveshare ESP32-S3 Touch LCD 7" (80
 * **Display Interface:** 16-bit parallel RGB565 driven via BufferedRGBBus (using internal SRAM bounce buffers) to completely eliminate screen wobble and horizontal image jitter caused by PSRAM bus contention during touch events.
 * **USB Host Port:** Dedicated native Full-Speed USB OTG port (GPIO 19/20) for USB-MIDI keyboard controllers and USB Audio Class output.
 
+And the ESP32-S3-DevKitC-1
+* ** MCU:** ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3
+* **Audio Interface:** PCM5102A I2S DAC Breakout
+* **Display Interface:** 240x320 2.4" SPI TFT LCD Touch Panel ST7789 with the switchable option before compile for ILI9341 (as these displays may come with either of these ICs).
+
 ## Audio Output Options
 Because the Waveshare 7-inch development board used for testing and development does not have an onboard audio DAC or 3.5 mm headphone jack, several output options are implemented:
 
