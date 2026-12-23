@@ -31,7 +31,7 @@ The primary reference hardware tested is the Waveshare ESP32-S3 Touch LCD 7" (80
 * **USB Host Port:** Dedicated native Full-Speed USB OTG port (GPIO 19/20) for USB-MIDI keyboard controllers and USB Audio Class output.
 
 And the ESP32-S3-DevKitC-1
-* ** MCU:** ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3
+* **MCU:** ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3
 * **Audio Interface:** PCM5102A I2S DAC Breakout
 * **Display Interface:** 240x320 2.4" SPI TFT LCD Touch Panel ST7789 with the switchable option before compile for ILI9341 (as these displays may come with either of these ICs).
 
@@ -85,14 +85,8 @@ Because the Waveshare 7-inch development board used for testing and development 
 
 ## Current Limitations
 * **Cabinet Resonance Transfer Function:** The cabinet filter (TransferFunctionFX) simulates the acoustic wooden body of the harmonium using frequency-domain processing. This has been overridden for the harmonium but the functionality is still incorporated in case the effect has to be modified. This was removed earier as the process was slow. However it has been improved.
-* **Simultaneous USB Audio Out + USB MIDI In:** The ESP32-S3 Waveshare 7 Inch Board has a single USB OTG controller. While hot-plugging between a MIDI keyboard and a USB audio dongle is supported, running both simultaneously through a passive hub is limited by the current driver architecture.
 * **WIFI streaming is too slow and delayed:** As I now have USB Audio working, this could probably be hidden going forward.
 * **Bellows Manual Control Not Tested:** I haven't tried connecting a switch.
-* **Board Selection:** Once the firmware is worked on further, the goal is to test on a less expensive / cost-effective ESP32-S3 development board such as the following which I have ordered:
-  * ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3
-  * PCM5102A I2S DAC Breakout
-  * 240x320 2.4" SPI TFT LCD Touch Panel ST7789 with the switchable option before compile for ILI9341 (as these displays may come with either of these ICs).
-  * I have created a mock up, but I have not been able to test this version as the parts are in the mail.
 * **Singing Voice Synthesis:** Needs to be worked on and is hidden from the main menu for now.
 * **USB Audio Must Be Plugged in Last:** When using USB Audio out, such as on the Waveshare 7" development board, both usb devices must be plugged into a hub on the 'USB' labelled USB port. The midi keyboard can be attached immediately. However, the user must select USB audio out before plugging in the USB audio otherwise the HID audio buttons will take the MIDI slot.
 
