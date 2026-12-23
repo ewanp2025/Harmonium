@@ -34,27 +34,24 @@ This is also tested running on the Waveshare ESP32-S3 Touch LCD 7", as I used th
 
 
 
-## Audio Output Options
-Because the Waveshare 7-inch development board used for testing and development does not have an onboard audio DAC or 3.5 mm headphone jack, several output options are implemented:
+## Pin Mapping for ESP32-S3-DevKitC-1
 
 * **I2S Hardware Audio (Default):** Digital PCM audio streams continuously out of the ESP32-S3 I2S0 peripheral at 22,050 Hz (16-bit stereo). 
-  *Pin mapping: Audio*
+  *Pin mapping: Audio (PCM5102A)*
   * BCLK (Bit Clock): GPIO 6
   * LRCK / WS (Word Select): GPIO 16
   * DOUT (Serial Data Out): GPIO 15
   * VIN: 3.3V
   * GND: GND
 
-  * Solder H3L (Left + Middle)
-  * Solder H4L (Middle + Right)
-  * When reading writing on PCM5102A board otherwise there will be no sound from PCM5102A,
+  * Solder bridge H3L (Left + Middle) on the PCM5102A when print is oriented the proper way up
+  * Solder bridge H4L (Middle + Right) on the PCM5102A when print is oriented the proper way up
 
  
-  *Pin mapping: Screen*
+  *Pin mapping: Screen (240x320 2.4" SPI TFT)*
   * MOSI (Master Out): GPIO 11
   * SCLK / SCK (Clock): GPIO 12
   * MISO (Master In): GPIO 13
-
  
   * TFT_CS (Chip Select): GPIO 10
   * TFT_DC (Data/Command): GPIO 4
@@ -68,19 +65,9 @@ Because the Waveshare 7-inch development board used for testing and development 
   * T_CLK (Touch Clock): GPIO 12 (Shared with TFT SCK)
   * T_DO (Touch MISO): GPIO 13 (Shared with TFT SDO)
 
-
   * VIN: 5V
   * GND: GND
      
-  Connect an external I2S DAC breakout (such as a PCM5102A for a 3.5 mm jack, or a MAX98357A for a direct speaker) to these pins for clean, zero-latency physical audio output. 
-
-* **Wi-Fi Hotspot Audio Streaming (OUT: WIFI):** The board creates its own standalone Wi-Fi Access Point named `Harmonium_Box` (Password: `12345678`). 
-  Connect your phone, tablet, or PC to the network and navigate to `http://192.168.4.1` in your browser. 
-  Tap Play on the web player to stream live 22.05 kHz uncompressed PCM audio directly to your device and listen through your phone's speakers, headphones, or a paired Bluetooth speaker.
-
-* **USB Audio Output (OUT: USB):** Supports standard USB Audio Class 1.0 (UAC 1.0) headphone dongles and DACs. 
-  > **Important Hardware Note:** This only works with some USB headphones and dongles without a USB OTG Power Splitter. First select the OUT: button to USB: NO DEV, then plug in the device afterwards and the button will change to USB: 48K OK and then play through the device
-
 ## Current Limitations
 * **Cabinet Resonance Transfer Function:** The cabinet filter (TransferFunctionFX) simulates the acoustic wooden body of the harmonium using frequency-domain processing. This has been overridden for the harmonium but the functionality is still incorporated in case the effect has to be modified. This was removed earier as the process was slow. However it has been improved.
 * **WIFI streaming is too slow and delayed:** As I now have USB Audio working, this could probably be hidden going forward.
@@ -89,14 +76,25 @@ Because the Waveshare 7-inch development board used for testing and development 
 * **USB Audio Must Be Plugged in Last:** When using USB Audio out, such as on the Waveshare 7" development board, both usb devices must be plugged into a hub on the 'USB' labelled USB port. The midi keyboard can be attached immediately. However, the user must select USB audio out before plugging in the USB audio otherwise the HID audio buttons will take the MIDI slot.
 
 ## Approximate Costs
-* **ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3:** $7.76 AUD (Aliexpress)
-* **PCM5102A I2S DAC Breakout:** $4.19 AUD (Aliexpress)
-* **240x320 2.4" SPI TFT LCD Touch Panel ST7789:** $13.74 AUD (Aliexpress)
-* **USB C OTG Splitter:** (as the two ports are very close to each other causing bending from USB OTG adaptors it is easier to split one) $3.16 AUD (Aliexpress)
+* **ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3:** $7.76 AUD (AliExpress)
+* **PCM5102A I2S DAC Breakout:** $4.19 AUD (AliExpress)
+* **240x320 2.4" SPI TFT LCD Touch Panel ST7789:** $13.74 AUD (AliExpress)
+* **USB C OTG Splitter:** (as the two ports are very close to each other causing bending from USB OTG adaptors it is easier to split one) $3.16 AUD (AliExpress)
 * **MIDI Keyboard:** $19.79 AUD (Aliexpress)
 * **Total Cost to Build:** $48.64 AUD
-## To build
 
+## Additional Selectable Audio Outputs (Especially for Waveshare ESP32-S3 Touch LCD 7")
+As the Waveshare ESP32-S3 Touch LCD 7" does not have GPIO for I2C, and was used in initial development, these selectable options were added during initial development so that traces would not have to be broken
+
+* **Wi-Fi Hotspot Audio Streaming (OUT: WIFI):** The board creates its own standalone Wi-Fi Access Point named `Harmonium_Box` (Password: `12345678`). 
+  Connect your phone, tablet, or PC to the network and navigate to `http://192.168.4.1` in your browser. 
+  Tap Play on the web player to stream live 22.05 kHz uncompressed PCM audio directly to your device and listen through your phone's speakers, headphones, or a paired Bluetooth speaker.
+
+* **USB Audio Output (OUT: USB):** Supports standard USB Audio Class 1.0 (UAC 1.0) headphone dongles and DACs. 
+  > **Important Hardware Note:** This only works with some USB headphones and dongles without a USB OTG Power Splitter. First select the OUT: button to USB: NO DEV, then plug in the device afterwards and the button will change to USB: 48K OK and then play through the device
+
+
+## To build
 ```bash
 For ESP32-S3-DevKitC-1 with 2.4 Inch Display
 python -m esptool --chip esp32s3 --port COM5 --baud 115200 erase_flash 
