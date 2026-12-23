@@ -82,7 +82,7 @@ This is also tested running on the Waveshare ESP32-S3 Touch LCD 7", as I used th
 * **PCM5102A I2S DAC Breakout:** $4.19 AUD (AliExpress)
 * **240x320 2.4" SPI TFT LCD Touch Panel ST7789:** $13.74 AUD (AliExpress)
 * **USB C OTG Splitter:** (as the two ports are very close to each other causing bending from USB OTG adaptors it is easier to split one) $3.16 AUD (AliExpress)
-* **MIDI Keyboard:** $19.79 AUD (Aliexpress)
+* **MIDI Keyboard:** $19.79 AUD (AliExpress)
 * **Total Cost to Build:** $48.64 AUD
 
 ## Additional Selectable Audio Outputs (Especially for Waveshare ESP32-S3 Touch LCD 7")
