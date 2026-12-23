@@ -98,10 +98,12 @@ Because the Waveshare 7-inch development board used for testing and development 
 ## To build
 
 ```bash
+For ESP32-S3-DevKitC-1 with 2.4 Inch Display
+python -m esptool --chip esp32s3 --port COM5 --baud 115200 erase_flash 
+python -m esptool --chip esp32s3 --port COM5 --baud 115200 write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin
+
+or For Waveshare ESP32-S3 Touch LCD 7"
 python -m esptool --chip esp32s3 --port COM3 --baud 115200 erase_flash 
 python -m esptool --chip esp32s3 --port COM3 --baud 115200 write_flash -z 0x0 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin
 
-or for 2.4 inch
-python -m esptool --chip esp32s3 --port COM5 --baud 115200 erase_flash 
-python -m esptool --chip esp32s3 --port COM5 --baud 115200 write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin
 ```
