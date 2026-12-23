@@ -1,7 +1,3 @@
-<img width="2040" height="1530" alt="IMG_20261223_153946848" src="https://github.com/user-attachments/assets/b1d6f397-3df4-422c-a67c-10faf0f5ae3a" />
-<img width="2040" height="1530" alt="IMG_20261223_153829933" src="https://github.com/user-attachments/assets/06a9a20c-bf4f-48da-9727-d190d20c4738" />
-![Uploading IMG_20261223_153946848.jpg…]()
-<img width="2040" height="1530" alt="IMG_20261223_153959337" src="https://github.com/user-attachments/assets/48994051-5ad9-4cab-89a2-7f14274dc971" />
 # Harmonium & Rhythm Box Prototype (ESP32)
 
 An open-source digital harmonium for the ESP32-S3 microcontroller with a touchscreen which can be controlled by attached MIDI keyboard. 
@@ -9,7 +5,9 @@ An open-source digital harmonium for the ESP32-S3 microcontroller with a touchsc
 The goal of this project is to build a dedicated, standalone electronic instrument and practice accompaniment machine that can be played with either on-screen touch keys or an external USB-MIDI keyboard. This software is free and can be used or modified for any device anyone builds or sells (so someone could if they so wanted, manufacture a MIDI keyboard and controller in one and use this software or a modification to control it).
 
 <img width="204" height="153" alt="IMG_20261223_151714976" src="https://github.com/user-attachments/assets/e6a48d04-31cc-4859-8d2f-4daad7a9fb8d" />
-
+<img width="204" height="153" alt="IMG_20261223_153946848" src="https://github.com/user-attachments/assets/b1d6f397-3df4-422c-a67c-10faf0f5ae3a" />
+<img width="204" height="153" alt="IMG_20261223_153829933" src="https://github.com/user-attachments/assets/06a9a20c-bf4f-48da-9727-d190d20c4738" />
+<img width="204" height="153" alt="IMG_20261223_153959337" src="https://github.com/user-attachments/assets/48994051-5ad9-4cab-89a2-7f14274dc971" />
 
 ## What It Does
 * **Real-Time Procedural Synthesis:** Generates authentic harmonium reed tones (multi-reed voicing with simulated bellows pressure and mechanical vibrato) directly from mathematical equations in real time so no sample packs or soundfonts required.
