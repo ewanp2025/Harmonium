@@ -190,7 +190,7 @@ inline std::vector<TalaTheka>& getTalaThekas() {
         {"Kaherva (8 Matra)", "4+4",
          {"Dha", "Ge", "Na", "Ti", "Na", "Ka", "Dhin", "Na"},
          {"Kartal Open", "-", "Kartal Closed", "Kartal Closed", "Kartal Open", "-", "Kartal Closed", "Kartal Closed"}},
-        {"Prabhupada (8 Matra)", "4+2+2",
+        {"P (8 Matra)", "4+2+2",
          {"Dha Ti Ra Ki", "Ta Ta Ta Ti", "Ra Ki Ta Ta", "Ka Ti Ra Ki", "Ta Dha Dhin -", "Dha - Dhin -", "Dha - - -", "- - - -"},
          {"Kartal Open", "-", "-", "-", "Kartal Closed", "-", "Kartal Open", "-"}},
         {"Kaherva Prakar 1 (8 Matra)", "4+4",
