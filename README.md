@@ -96,7 +96,7 @@ As the Waveshare ESP32-S3 Touch LCD 7" does not have GPIO for I2C, and was used 
   > **Important Hardware Note:** This only works with some USB headphones and dongles without a USB OTG Power Splitter. First select the OUT: button to USB: NO DEV, then plug in the device afterwards and the button will change to USB: 48K OK and then play through the device
 
 
-## To build
+## To Flash Firmware to Device
 ```bash
 For ESP32-S3-DevKitC-1 with 2.4 Inch Display
 python -m esptool --chip esp32s3 --port COM5 --baud 115200 erase_flash 
