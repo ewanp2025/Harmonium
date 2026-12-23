@@ -1,6 +1,6 @@
-# Harmonium & Rhythm Box Prototype (ESP32)
+# Harmonium & Rhythm Box (ESP32) MIDI Controlled
 
-An open-source digital harmonium for the ESP32-S3 microcontroller with a touchscreen which can be controlled by attached MIDI keyboard. 
+An open-source digital harmonium for the ESP32-S3 microcontroller with a touchscreen which can be controlled by an attached MIDI keyboard. 
 
 The goal of this project is to build a dedicated, standalone electronic instrument and practice accompaniment machine that can be played with either on-screen touch keys or an external USB-MIDI keyboard. This software is free and can be used or modified for any device anyone builds or sells (so someone could if they so wanted, manufacture a MIDI keyboard and controller in one and use this software or a modification to control it).
 
@@ -25,15 +25,14 @@ The sound generation in this project uses mathematical expression parsing rather
 Credit goes to the creators of the LMMS Xpressive synthesizer plugin for establishing this expression language. Because the instruments were originally modeled and synthesized in LMMS Xpressive, this firmware includes a lightweight, standalone C++ parser and abstract syntax tree (AST) evaluator that runs the formulas directly on the ESP32-S3. This allows reed harmonics, bellows modulation, envelope decay, and percussion transients to be updated and refined purely in code without bloating flash storage with audio files.
 
 ## Hardware & Current Setup
-The primary reference hardware tested is the Waveshare ESP32-S3 Touch LCD 7" (800×480 parallel RGB display with Goodix GT911 capacitive touch):
-* **MCU:** ESP32-S3-WROOM-1 (16 MB Flash, 8 MB Octal PSRAM).
-* **Display Interface:** 16-bit parallel RGB565 driven via BufferedRGBBus (using internal SRAM bounce buffers) to completely eliminate screen wobble and horizontal image jitter caused by PSRAM bus contention during touch events.
-* **USB Host Port:** Dedicated native Full-Speed USB OTG port (GPIO 19/20) for USB-MIDI keyboard controllers and USB Audio Class output.
-
-And the ESP32-S3-DevKitC-1
+This is designed for the ESP32-S3-DevKitC-1
 * **MCU:** ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3
 * **Audio Interface:** PCM5102A I2S DAC Breakout
 * **Display Interface:** 240x320 2.4" SPI TFT LCD Touch Panel ST7789 with the switchable option before compile for ILI9341 (as these displays may come with either of these ICs).
+
+This is also tested running on the Waveshare ESP32-S3 Touch LCD 7", as I used the Waveshare ESP32-S3 Touch LCD 7" for early development before switching to the ESP32-S3-DevKitC-1
+
+
 
 ## Audio Output Options
 Because the Waveshare 7-inch development board used for testing and development does not have an onboard audio DAC or 3.5 mm headphone jack, several output options are implemented:
@@ -89,6 +88,13 @@ Because the Waveshare 7-inch development board used for testing and development 
 * **Singing Voice Synthesis:** Needs to be worked on and is hidden from the main menu for now.
 * **USB Audio Must Be Plugged in Last:** When using USB Audio out, such as on the Waveshare 7" development board, both usb devices must be plugged into a hub on the 'USB' labelled USB port. The midi keyboard can be attached immediately. However, the user must select USB audio out before plugging in the USB audio otherwise the HID audio buttons will take the MIDI slot.
 
+## Approximate Costs
+* **ESP32-S3-DevKitC-1 8MB PSRAM 16MB FLASH N16R8 44Pin CP2102 Type-C ESP32S3:** $7.76 AUD (Aliexpress)
+* **PCM5102A I2S DAC Breakout:** $4.19 AUD (Aliexpress)
+* **240x320 2.4" SPI TFT LCD Touch Panel ST7789:** $13.74 AUD (Aliexpress)
+* **USB C OTG Splitter:** (as the two ports are very close to each other causing bending from USB OTG adaptors it is easier to split one) $3.16 AUD (Aliexpress)
+* **MIDI Keyboard:** $19.79 AUD (Aliexpress)
+* **Total Cost to Build:** $48.64 AUD
 ## To build
 
 ```bash
