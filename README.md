@@ -4,6 +4,9 @@ An open-source digital harmonium for the ESP32-S3 microcontroller with a touchsc
 
 The goal of this project is to build a dedicated, standalone electronic instrument and practice accompaniment machine that can be played with either on-screen touch keys or an external USB-MIDI keyboard. This software is free and can be used or modified for any device anyone builds or sells (so someone could if they so wanted, manufacture a MIDI keyboard and controller in one and use this software or a modification to control it).
 
+<img width="204" height="153" alt="IMG_20261223_151714976" src="https://github.com/user-attachments/assets/e6a48d04-31cc-4859-8d2f-4daad7a9fb8d" />
+
+
 ## What It Does
 * **Real-Time Procedural Synthesis:** Generates authentic harmonium reed tones (multi-reed voicing with simulated bellows pressure and mechanical vibrato) directly from mathematical equations in real time so no sample packs or soundfonts required.
 * **Full Rhythm Section:** Synthesised traditional percussion sounds and patterns.
@@ -38,8 +41,7 @@ Because the Waveshare 7-inch development board used for testing and development 
 
   * Solder H3L (Left + Middle)
   * Solder H4L (Middle + Right)
-  * When reading writing on PCM5102A board otherwise there will be no sound from PCM5102A,<img width="2040" height="1530" alt="IMG_20261223_151714976" src="https://github.com/user-attachments/assets/c6028477-95b6-4d15-adc6-6fa54ca19ef1" />
-<img width="2040" height="1530" alt="IMG_20261223_151714976" src="https://github.com/user-attachments/assets/e6a48d04-31cc-4859-8d2f-4daad7a9fb8d" />
+  * When reading writing on PCM5102A board otherwise there will be no sound from PCM5102A,
 
  
   *Pin mapping: Screen*
