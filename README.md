@@ -6,8 +6,8 @@ The goal of this project is to build a dedicated, standalone electronic instrume
 
 <img width="204" height="153" alt="IMG_20261223_151714976" src="https://github.com/user-attachments/assets/e6a48d04-31cc-4859-8d2f-4daad7a9fb8d" />
 <img width="204" height="153" alt="IMG_20261223_153946848" src="https://github.com/user-attachments/assets/b1d6f397-3df4-422c-a67c-10faf0f5ae3a" />
-<img width="204" height="153" alt="IMG_20261223_153829933" src="https://github.com/user-attachments/assets/06a9a20c-bf4f-48da-9727-d190d20c4738" />
 <img width="204" height="153" alt="IMG_20261223_153959337" src="https://github.com/user-attachments/assets/48994051-5ad9-4cab-89a2-7f14274dc971" />
+<img width="204" height="153" alt="IMG_20261223_153829933" src="https://github.com/user-attachments/assets/06a9a20c-bf4f-48da-9727-d190d20c4738" />
 
 ## What It Does
 * **Real-Time Procedural Synthesis:** Generates authentic harmonium reed tones (multi-reed voicing with simulated bellows pressure and mechanical vibrato) directly from mathematical equations in real time so no sample packs or soundfonts required.
