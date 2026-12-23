@@ -1,3 +1,4 @@
+<img width="2040" height="1530" alt="IMG_20261223_153959337" src="https://github.com/user-attachments/assets/48994051-5ad9-4cab-89a2-7f14274dc971" />
 # Harmonium & Rhythm Box Prototype (ESP32)
 
 An open-source digital harmonium for the ESP32-S3 microcontroller with a touchscreen which can be controlled by attached MIDI keyboard. 
